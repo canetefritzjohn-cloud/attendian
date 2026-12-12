@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "764831882153",
+    "project_id": "attendians-c706d",
+    "storage_bucket": "attendians-c706d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:764831882153:android:0987b139cc81599c0c42b8",
+        "android_client_info": {
+          "package_name": "com.example.attendians"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTTVqj9NdexuqdbYVSLMHKxopxQ5lJyFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
